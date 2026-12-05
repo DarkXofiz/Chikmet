@@ -1,0 +1,22 @@
+{
+  "required": false,
+  "package": "com.chikmet.client.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "client": [
+    "KeyboardMixin",
+    "MinecraftClientMixin",
+    "MouseScrollMixin",
+    "EntityRenderMixin",
+    "EntityRenderDispatcherMixin",
+    "EntityHitboxMixin",
+    "PlayerSwingMixin",
+    "MouseMixin",
+    "ClientPlayerEntityMixin",
+    "ItemInteractionMixin",
+    "EntityInteractionMixin",
+    "BowItemMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 0
+  }
+}

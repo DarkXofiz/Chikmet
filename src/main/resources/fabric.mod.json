@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "id": "chikmet",
+  "version": "${version}",
+  "environment": "client",
+  "name": "Chikmet",
+  "description": "Chikmet client mod for Minecraft 1.20.1 (Fabric).",
+  "icon": "assets/chikmet/icon.png",
+  "authors": [
+    "DarkXofiz"
+  ],
+  "contributors": [],
+  "license": "LGPL-3.0-only",
+  "depends": {
+    "fabricloader": ">=0.15.11",
+    "minecraft": "1.20.x",
+    "java": ">=17",
+    "fabric-api": "*"
+  },
+  "entrypoints": {
+    "client": [
+      "com.chikmet.client.ChikmetClient"
+    ]
+  },
+  "mixins": [
+    "chikmet.mixins.json"
+  ],
+  "contact": {
+    "homepage": "https://github.com/DarkXofiz/Chikmet",
+    "sources": "https://github.com/DarkXofiz/Chikmet"
+  }
+}
